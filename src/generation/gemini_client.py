@@ -24,7 +24,7 @@ if not api_key:
 
 # Initialize Gemini client
 client = genai.Client(api_key=api_key)
-
+print("RESEARCHAI GEMINI MODEL: gemini-3.5-flash-lite")
 
 def generate_answer(prompt):
     response = client.models.generate_content(
