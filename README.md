@@ -11,7 +11,7 @@ Instead of manually searching through lengthy research documents, users can uplo
 
 **Live Application:** [ResearchAI – AI Research Paper Assistant](https://ai-research-paper-assistant-pr6sxwqkjq57wknr8gkajx.streamlit.app/)
 
-**GitHub Repository:** [AI Research Paper Assistant](https://github.com/suganthenp-debug/AI-Research-Paper-Assistant)
+
 
 ---
 
